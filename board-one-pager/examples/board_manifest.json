@@ -3,7 +3,7 @@
   "source_label": "Google Sheet export (monthly_metrics.csv)",
   "source_hash": "fb8bff7fc829",
   "validation": "PASS",
-  "refreshed_utc": "2026-12-08 01:28",
+  "refreshed_utc": "2026-12-08 23:14",
   "rows": 19,
-  "script_sha": "c8cb99a"
+  "script_sha": "a87983f"
 }
